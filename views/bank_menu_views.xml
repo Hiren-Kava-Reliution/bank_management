@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem id="bank_management_root" name="Bank Management"/>
+
+    <menuitem id="bank_customer_menu" name="Bank Customer" parent="bank_management_root" action="bank_customer_action"/>
+</odoo>

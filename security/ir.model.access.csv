@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bank_account,access_bank_account,model_bank_account,base.group_user,1,1,1,1
+access_bank_account_transaction,access_bank_account_transaction,model_bank_account_transaction,base.group_user,1,1,1,1
+access_bank_customer,access_bank_customer,model_bank_customer,base.group_user,1,1,1,1
